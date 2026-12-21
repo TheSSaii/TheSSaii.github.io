@@ -3,20 +3,20 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Simón Morales — Catálogos web con pedidos por WhatsApp</title>
+    <title>Simón Morales — Desarrollo web y móvil full-stack</title>
     <meta
       name="description"
-      content="Catálogos y cartas digitales para negocios locales con pedidos directos a WhatsApp. Publicación en 5 a 7 días hábiles. Copacabana, Bello y Medellín."
+      content="Aplicaciones web y móviles a medida: autenticación, roles, CRUD, APIs y bases de datos MySQL. También catálogos digitales con pedidos por WhatsApp. Medellín y remoto."
     />
     <link rel="canonical" href="https://thessaii.github.io/" />
     <meta name="theme-color" content="#174235" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_CO" />
     <meta property="og:site_name" content="Simón Morales" />
-    <meta property="og:title" content="Tu carta o catálogo digital con pedidos directos a WhatsApp" />
+    <meta property="og:title" content="Desarrollo web y móvil full-stack a medida" />
     <meta
       property="og:description"
-      content="Tu cliente elige productos, tamaños y cantidades en el celular, y el pedido te llega armado a WhatsApp. Sin cuentas, sin comisiones y sin app."
+      content="Aplicaciones con usuarios, roles, CRUD y bases de datos. React, Next.js, NestJS, Node.js, MySQL y React Native."
     />
     <meta property="og:url" content="https://thessaii.github.io/" />
     <meta property="og:image" content="https://thessaii.github.io/assets/og-cover.jpg" />
@@ -37,14 +37,15 @@
       <div class="shell header-inner">
         <a class="brand" href="#inicio">Simón Morales</a>
         <nav class="site-nav" aria-label="Principal">
-          <a href="#catalogos">Catálogos</a>
-          <a href="#proceso">Cómo funciona</a>
-          <a href="#paquetes">Precios</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#proceso">Proceso</a>
+          <a href="#precios">Precios</a>
           <a href="#preguntas">Preguntas</a>
         </nav>
         <a
           class="header-cta"
-          href="https://wa.me/573150004510?text=Hola%20Sim%C3%B3n%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n%20sobre%20un%20cat%C3%A1logo%20digital%20para%20mi%20negocio."
+          href="https://wa.me/573150004510?text=Hola%20Sim%C3%B3n%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20contarte%20sobre%20un%20proyecto."
           target="_blank"
           rel="noopener"
           >Escribir por WhatsApp</a
@@ -55,211 +56,369 @@
     <main id="contenido">
       <section class="hero shell" id="inicio">
         <div class="hero-copy">
-          <h1>Tu carta o catálogo digital con pedidos directos a WhatsApp.</h1>
+          <h1>Aplicaciones web y móviles a medida. De la base de datos a la pantalla.</h1>
           <p class="lead">
-            Muestro tu carta en una página que abre rápido en cualquier celular. Tu cliente elige
-            productos, tamaños y cantidades, y el pedido te llega armado a WhatsApp. Sin cuentas,
-            sin comisiones y sin app.
+            Construyo sistemas con usuarios, roles, CRUD y bases de datos, además de catálogos
+            digitales con pedidos por WhatsApp. Trabajo con React, Next.js, NestJS, Node.js, MySQL y
+            React Native.
           </p>
           <div class="hero-actions">
             <a
               class="button button-primary"
-              href="https://wa.me/573150004510?text=Hola%20Sim%C3%B3n%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n%20sobre%20un%20cat%C3%A1logo%20digital%20para%20mi%20negocio."
+              href="https://wa.me/573150004510?text=Hola%20Sim%C3%B3n%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20contarte%20sobre%20un%20proyecto."
               target="_blank"
               rel="noopener"
-              >Escribirme por WhatsApp</a
+              >Contarme qué necesitas</a
             >
-            <a class="button button-secondary" href="#catalogos">Ver catálogos publicados</a>
+            <a class="button button-secondary" href="#proyectos">Ver proyectos</a>
           </div>
           <p class="hero-note">
-            Atiendo en Copacabana, Bello, Girardota y el norte de Medellín. También trabajo remoto.
+            Copacabana y Valle de Aburrá. Trabajo remoto con clientes de otras ciudades.
           </p>
         </div>
 
-        <aside class="order-card" aria-label="Ejemplo de pedido recibido por WhatsApp">
+        <aside class="order-card system-card" aria-label="Ejemplo de un sistema web y móvil">
           <span class="order-stamp">Ejemplo</span>
           <div class="order-head">
-            <span class="order-app">WhatsApp</span>
-            <span class="order-time">4:32 p. m.</span>
+            <span class="order-app">Sistema web y móvil</span>
+            <span class="order-time">Proyecto</span>
           </div>
-          <div class="order-chat">
-            <p class="chat-sender">Pedido web de Artellano</p>
-            <div class="bubble">
-              <p class="bubble-title">Pedido:</p>
-              <ul class="ticket-items">
-                <li><span>1 × Papas mexicanas (Mediana)</span><span>$36.000</span></li>
-                <li><span>1 × Aros de cebolla x10</span><span>$14.000</span></li>
-              </ul>
-              <p class="ticket-meta">
-                Entrega: domicilio en Copacabana<br />
-                Pago: Nequi<br />
-                Nota: sin crema agria
-              </p>
-              <p class="ticket-total"><span>Total</span><span>$50.000</span></p>
+          <div class="system-body">
+            <div class="system-row">
+              <span>Acceso</span>
+              <span>Usuarios, roles y permisos</span>
+            </div>
+            <div class="system-row">
+              <span>Datos</span>
+              <span>MySQL, SQL Server o Firestore</span>
+            </div>
+            <div class="system-row">
+              <span>Módulos</span>
+              <span>Usuarios, productos, pedidos, reportes</span>
+            </div>
+            <div class="system-row">
+              <span>Web</span>
+              <span>React + Next.js</span>
+            </div>
+            <div class="system-row">
+              <span>Móvil</span>
+              <span>React Native + API REST</span>
             </div>
           </div>
+          <div class="system-chat">
+            <span class="chat-label">Pedido recibido por WhatsApp</span>
+            <p>1 × Papas mexicanas (Mediana) · $36.000</p>
+          </div>
           <p class="order-caption">
-            Ejemplo de mensaje. El pedido se arma en la página y se abre en tu WhatsApp listo para
-            enviar.
+            Ejemplo de lo que puede incluir un proyecto: acceso por roles, base de datos, web, móvil
+            y pedidos por WhatsApp.
           </p>
         </aside>
       </section>
 
-      <section class="section" id="catalogos">
+      <section class="section section-tint" id="servicios">
         <div class="shell">
           <div class="section-head">
-            <h2>Catálogos publicados</h2>
+            <h2>Qué puedo construir</h2>
             <p>
-              Tres negocios locales, tres formas distintas de pedir. Todos están en línea y se
-              abren desde el celular.
+              Desde un catálogo sencillo hasta un sistema con varios roles y módulos. Cada proyecto
+              se cotiza según lo que necesita el negocio.
             </p>
           </div>
 
-          <div class="demo-tabs" role="tablist" aria-label="Elegir catálogo">
-            <button
-              class="demo-tab is-active"
-              id="tab-artellano"
-              role="tab"
-              aria-selected="true"
-              aria-controls="demo-panel"
-              tabindex="0"
-              data-demo="artellano"
-            >
-              Artellano
-            </button>
-            <button
-              class="demo-tab"
-              id="tab-preston"
-              role="tab"
-              aria-selected="false"
-              aria-controls="demo-panel"
-              tabindex="-1"
-              data-demo="preston"
-            >
-              Preston Clothing
-            </button>
-            <button
-              class="demo-tab"
-              id="tab-allnatural"
-              role="tab"
-              aria-selected="false"
-              aria-controls="demo-panel"
-              tabindex="-1"
-              data-demo="allnatural"
-            >
-              All Natural
-            </button>
+          <div class="service-grid">
+            <article class="service">
+              <h3>Aplicaciones web a medida</h3>
+              <p>
+                Paneles de administración y sistemas internos con inicio de sesión, roles y permisos,
+                CRUD de usuarios, productos, pedidos o citas, reportes y conexión a base de datos.
+              </p>
+              <p class="service-stack">React · Next.js · Vite · Node.js · NestJS · MySQL</p>
+            </article>
+            <article class="service">
+              <h3>Aplicaciones móviles</h3>
+              <p>
+                Apps con React Native y Expo conectadas a una API: almacenamiento local con SQLite,
+                sincronización, recordatorios locales y autenticación de usuarios.
+              </p>
+              <p class="service-stack">React Native · Expo · SQLite · REST API</p>
+            </article>
+            <article class="service">
+              <h3>APIs y bases de datos</h3>
+              <p>
+                Modelos relacionales en MySQL o SQL Server, endpoints REST con validación,
+                autenticación con tokens o sesiones y pruebas automatizadas sobre los flujos
+                principales.
+              </p>
+              <p class="service-stack">Node.js · NestJS · Express · MySQL · SQL Server</p>
+            </article>
+            <article class="service">
+              <h3>Catálogos y páginas web</h3>
+              <p>
+                Catálogos y cartas digitales con pedidos directos a WhatsApp, landing pages y sitios
+                rápidos para negocios locales, publicados en GitHub Pages o Vercel.
+              </p>
+              <p class="service-stack">React · Vite · Tailwind CSS · WhatsApp</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="proyectos">
+        <div class="shell">
+          <div class="section-head">
+            <h2>Proyectos publicados</h2>
+            <p>
+              Una muestra de lo que he construido: aplicaciones con usuarios y datos, y catálogos que
+              ya están en línea.
+            </p>
           </div>
 
-          <div
-            class="demo-panel"
-            id="demo-panel"
-            role="tabpanel"
-            aria-labelledby="tab-artellano"
-            tabindex="0"
-          >
-            <a
-              class="demo-shot"
-              id="demo-shot"
-              href="https://thessaii.github.io/artellano-catalogo/"
-              target="_blank"
-              rel="noopener"
-              aria-label="Abrir el catálogo de Artellano en una pestaña nueva"
-            >
-              <img
-                id="demo-image"
-                src="assets/artellano.jpg"
-                width="1280"
-                height="800"
-                alt="Captura del catálogo de Artellano"
-              />
-            </a>
-            <div class="demo-copy">
-              <p class="demo-kicker" id="demo-kicker">Comida rápida y helados, Copacabana</p>
-              <h3 id="demo-title">Artellano</h3>
-              <p id="demo-description">
-                Carta de nueve categorías con tamaños de papas y un pedido que se envía completo a
-                WhatsApp.
-              </p>
-              <ul class="demo-points" id="demo-points">
-                <li>Precios por tamaño que cambian antes de agregar.</li>
-                <li>Domicilio o recogida en local, con validación de datos.</li>
-              </ul>
-              <a
-                class="text-link"
-                id="demo-link"
-                href="https://thessaii.github.io/artellano-catalogo/"
-                target="_blank"
-                rel="noopener"
-                >Abrir el catálogo de Artellano</a
-              >
+          <div class="projects-block">
+            <h3 class="subsection-title">Aplicaciones full-stack y móviles</h3>
+            <div class="project-list">
+              <article class="project-item">
+                <h4>Library API</h4>
+                <p>
+                  API REST y aplicación web de biblioteca con autenticación, permisos por rol,
+                  documentación OpenAPI y pruebas con Vitest. Está desplegada en Vercel.
+                </p>
+                <div class="project-links">
+                  <a href="https://library-api-seven-bice.vercel.app" target="_blank" rel="noopener"
+                    >Ver demo</a
+                  >
+                  <a href="https://github.com/TheSSaii/LIBRARY-API" target="_blank" rel="noopener"
+                    >Código</a
+                  >
+                </div>
+              </article>
+              <article class="project-item">
+                <h4>App de biblioteca</h4>
+                <p>
+                  App móvil offline-first con Expo y SQLite: cola de salida, peticiones idempotentes,
+                  manejo de conflictos y 66 pruebas con Jest.
+                </p>
+                <div class="project-links">
+                  <a href="https://github.com/TheSSaii/library_app" target="_blank" rel="noopener"
+                    >Código</a
+                  >
+                </div>
+              </article>
+              <article class="project-item">
+                <h4>Aplicación bancaria</h4>
+                <p>
+                  Cajero automático y panel administrativo con Spring Boot 3 y SQL Server en Docker,
+                  con pruebas funcionales de ambos flujos usando MockMvc.
+                </p>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/TheSSaii/AplicacionBancaria"
+                    target="_blank"
+                    rel="noopener"
+                    >Código</a
+                  >
+                </div>
+              </article>
+              <article class="project-item">
+                <h4>API de tareas</h4>
+                <p>
+                  API REST con registro e inicio de sesión, Firestore y sincronización incremental.
+                  La consume una app Expo con SQLite.
+                </p>
+                <div class="project-links">
+                  <a href="https://lista-de-tareas-api.vercel.app" target="_blank" rel="noopener"
+                    >Demo</a
+                  >
+                  <a
+                    href="https://github.com/TheSSaii/lista-de-tareas-API"
+                    target="_blank"
+                    rel="noopener"
+                    >API</a
+                  >
+                  <a
+                    href="https://github.com/TheSSaii/lista-de-tareas-app"
+                    target="_blank"
+                    rel="noopener"
+                    >App</a
+                  >
+                </div>
+              </article>
+              <article class="project-item">
+                <h4>Weather Intelligence</h4>
+                <p>
+                  Aplicación web de clima con condiciones actuales, evaluación operativa y búsqueda
+                  de ciudades, hecha con React, Vite, Node.js y OpenWeather.
+                </p>
+                <div class="project-links">
+                  <a
+                    href="https://weather-intelligence-phi.vercel.app"
+                    target="_blank"
+                    rel="noopener"
+                    >Ver demo</a
+                  >
+                  <a
+                    href="https://github.com/TheSSaii/WeatherIntelligence"
+                    target="_blank"
+                    rel="noopener"
+                    >Código</a
+                  >
+                </div>
+              </article>
             </div>
           </div>
 
-          <p class="fineprint">
-            Son propuestas no oficiales hechas como muestra. Si algún negocio pide retirar la suya,
-            se elimina.
-          </p>
+          <div class="projects-block">
+            <h3 class="subsection-title">Catálogos web con pedidos por WhatsApp</h3>
+
+            <div class="demo-tabs" role="tablist" aria-label="Elegir catálogo">
+              <button
+                class="demo-tab is-active"
+                id="tab-artellano"
+                role="tab"
+                aria-selected="true"
+                aria-controls="demo-panel"
+                tabindex="0"
+                data-demo="artellano"
+              >
+                Artellano
+              </button>
+              <button
+                class="demo-tab"
+                id="tab-preston"
+                role="tab"
+                aria-selected="false"
+                aria-controls="demo-panel"
+                tabindex="-1"
+                data-demo="preston"
+              >
+                Preston Clothing
+              </button>
+              <button
+                class="demo-tab"
+                id="tab-allnatural"
+                role="tab"
+                aria-selected="false"
+                aria-controls="demo-panel"
+                tabindex="-1"
+                data-demo="allnatural"
+              >
+                All Natural
+              </button>
+            </div>
+
+            <div
+              class="demo-panel"
+              id="demo-panel"
+              role="tabpanel"
+              aria-labelledby="tab-artellano"
+              tabindex="0"
+            >
+              <a
+                class="demo-shot"
+                id="demo-shot"
+                href="https://thessaii.github.io/artellano-catalogo/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Abrir el catálogo de Artellano en una pestaña nueva"
+              >
+                <img
+                  id="demo-image"
+                  src="assets/artellano.jpg"
+                  width="1280"
+                  height="800"
+                  alt="Captura del catálogo de Artellano"
+                />
+              </a>
+              <div class="demo-copy">
+                <p class="demo-kicker" id="demo-kicker">Comida rápida y helados, Copacabana</p>
+                <h4 id="demo-title">Artellano</h4>
+                <p id="demo-description">
+                  Carta de nueve categorías con tamaños de papas y un pedido que se envía completo a
+                  WhatsApp.
+                </p>
+                <ul class="demo-points" id="demo-points">
+                  <li>Precios por tamaño que cambian antes de agregar.</li>
+                  <li>Domicilio o recogida en local, con validación de datos.</li>
+                </ul>
+                <a
+                  class="text-link"
+                  id="demo-link"
+                  href="https://thessaii.github.io/artellano-catalogo/"
+                  target="_blank"
+                  rel="noopener"
+                  >Abrir el catálogo de Artellano</a
+                >
+              </div>
+            </div>
+
+            <p class="fineprint">
+              Son propuestas no oficiales hechas como muestra. Si algún negocio pide retirar la suya,
+              se elimina.
+            </p>
+          </div>
         </div>
       </section>
 
       <section class="section section-tint" id="proceso">
         <div class="shell">
           <div class="section-head">
-            <h2>Cómo se hace</h2>
-            <p>Sin reuniones largas ni trámites. Tres pasos y el catálogo queda en línea.</p>
+            <h2>Cómo trabajo</h2>
+            <p>Sin reuniones largas ni trámites. Tres pasos desde la idea hasta la entrega.</p>
           </div>
           <ol class="steps">
             <li>
               <span class="step-number" aria-hidden="true">1</span>
-              <h3>Me escribes por WhatsApp</h3>
+              <h3>Me cuentas qué necesitas</h3>
               <p>
-                Me cuentas qué vendes y te digo si el catálogo te sirve. Si seguimos, te envío una
-                cotización de una página con alcance, precio y fecha. Se empieza con el 50%.
+                Me escribes por WhatsApp con la idea, el proceso que quieres digitalizar o el
+                problema que tienes. Si hace falta, hacemos una llamada corta y te envío una
+                cotización con alcance, precio y fecha.
               </p>
             </li>
             <li>
               <span class="step-number" aria-hidden="true">2</span>
-              <h3>Publico tu catálogo</h3>
+              <h3>Construyo por avances</h3>
               <p>
-                Con tu carta, fotos y número de WhatsApp listos, publico en 5 a 7 días hábiles.
-                Hacemos una ronda de cambios y lo revisamos juntos en el celular.
+                Empiezo por el modelo de datos y las pantallas principales, y sigo con la lógica, los
+                roles y las pruebas. Revisamos avances en el celular y hacemos una o dos rondas de
+                cambios según el paquete.
               </p>
             </li>
             <li>
               <span class="step-number" aria-hidden="true">3</span>
-              <h3>Recibes pedidos en WhatsApp</h3>
+              <h3>Entrego, publico y explico</h3>
               <p>
-                El cliente arma el pedido en la página y se abre tu chat con el mensaje completo. Te
-                grabo un video corto para que sepas actualizar productos y precios.
+                Dejo el sistema en línea, te entrego el código y te grabo un video corto mostrando
+                cómo usarlo. Si necesitas cambios después, está el plan de mantenimiento.
               </p>
             </li>
           </ol>
         </div>
       </section>
 
-      <section class="section" id="paquetes">
+      <section class="section" id="precios">
         <div class="shell">
           <div class="section-head">
             <h2>Paquetes y precios</h2>
             <p>
-              Precios de lanzamiento para los primeros tres clientes. Después pasan a la tarifa
-              normal. Todos los valores están en pesos colombianos.
+              Precios de lanzamiento para catálogos y páginas web. Las aplicaciones a medida se
+              cotizan según módulos, roles y tiempo. Todos los valores están en pesos colombianos.
             </p>
           </div>
 
           <div class="price-board">
             <article class="price-row">
               <div class="price-intro">
-                <h3>Esencial</h3>
-                <p>Para empezar con una carta corta.</p>
+                <h3>Catálogo web o página</h3>
+                <p>Para mostrar tu carta o servicio y recibir pedidos por WhatsApp.</p>
               </div>
               <ul class="price-features">
-                <li>Hasta 20 productos en una página</li>
+                <li>Hasta 20 productos (Esencial) o 40 (Completo)</li>
                 <li>Filtros por categoría y buscador</li>
                 <li>Pedido o consulta armados a WhatsApp</li>
                 <li>Publicado en GitHub Pages o Vercel</li>
-                <li>Una ronda de cambios</li>
+                <li>Dominio propio incluido en el plan Completo</li>
+                <li>Video de capacitación y soporte de 30 días en el plan Completo</li>
               </ul>
               <div class="price-figure">
                 <span class="price-now">desde $450.000</span>
@@ -270,21 +429,38 @@
 
             <article class="price-row">
               <div class="price-intro">
-                <h3>Completo</h3>
-                <p>Para una carta más amplia y dominio propio.</p>
+                <h3>Aplicación web a medida</h3>
+                <p>Usuarios, roles, CRUD y base de datos.</p>
               </div>
               <ul class="price-features">
-                <li>Hasta 40 productos</li>
-                <li>Todo lo del paquete Esencial</li>
-                <li>Dominio propio configurado</li>
-                <li>Dos rondas de cambios</li>
-                <li>Video de capacitación de 10 minutos</li>
-                <li>Soporte por 30 días</li>
+                <li>Inicio de sesión y permisos por rol</li>
+                <li>Módulos CRUD: usuarios, productos, pedidos, citas o inventario</li>
+                <li>Base de datos MySQL, SQL Server o Firestore</li>
+                <li>API REST y panel administrativo</li>
+                <li>Pruebas de los flujos principales</li>
               </ul>
               <div class="price-figure">
-                <span class="price-now">desde $700.000</span>
-                <span class="price-meta">lanzamiento</span>
-                <span class="price-was">Después: desde $1.000.000</span>
+                <span class="price-now price-now-small">Según alcance</span>
+                <span class="price-meta">cotización en una página</span>
+                <span class="price-was">Anticipo del 50%</span>
+              </div>
+            </article>
+
+            <article class="price-row">
+              <div class="price-intro">
+                <h3>Aplicación móvil</h3>
+                <p>React Native y Expo conectada a tu API.</p>
+              </div>
+              <ul class="price-features">
+                <li>Pantallas para Android e iOS desde una misma base</li>
+                <li>Inicio de sesión y datos del usuario</li>
+                <li>Almacenamiento local y sincronización</li>
+                <li>Conexión a la API y recordatorios locales</li>
+              </ul>
+              <div class="price-figure">
+                <span class="price-now price-now-small">Según alcance</span>
+                <span class="price-meta">cotización en una página</span>
+                <span class="price-was">Anticipo del 50%</span>
               </div>
             </article>
 
@@ -294,8 +470,9 @@
                 <p>Opcional, mes a mes.</p>
               </div>
               <ul class="price-features">
-                <li>Hasta 2 actualizaciones al mes: precios, productos o fotos</li>
-                <li>Revisión de que el sitio siga arriba</li>
+                <li>Hasta 2 actualizaciones al mes</li>
+                <li>Revisión de que el sitio o sistema siga arriba</li>
+                <li>Cambios pequeños de texto, precios o productos</li>
               </ul>
               <div class="price-figure">
                 <span class="price-now">$60.000 a $100.000</span>
@@ -307,7 +484,7 @@
 
           <div class="pricing-notes">
             <p>
-              <strong>Pago:</strong> 50% para empezar y 50% cuando el catálogo quede publicado. Cada
+              <strong>Pago:</strong> 50% para empezar y 50% cuando el proyecto quede entregado. Cada
               ronda extra de cambios cuesta entre $80.000 y $120.000.
             </p>
             <p>
@@ -317,8 +494,8 @@
             </p>
             <p>
               El dominio propio se compra a nombre del negocio (aproximadamente US$10 a US$15 al
-              año). Los precios y la disponibilidad de los productos son responsabilidad del
-              negocio.
+              año). Para aplicaciones a medida, el alcance y la fecha de entrega quedan por escrito
+              antes de empezar.
             </p>
           </div>
         </div>
@@ -333,52 +510,62 @@
 
           <div class="faq-list">
             <details>
-              <summary>¿Cobras comisión por cada pedido?</summary>
+              <summary>¿Qué tipo de proyectos haces?</summary>
+              <p>
+                Aplicaciones web con usuarios y roles, sistemas de gestión con CRUD, APIs REST, apps
+                móviles con React Native, bases de datos MySQL o SQL Server, landing pages y
+                catálogos con pedidos por WhatsApp.
+              </p>
+            </details>
+            <details>
+              <summary>¿Con qué tecnologías trabajas?</summary>
+              <p>
+                React, Next.js, Vite, TypeScript, Node.js, NestJS, Express, React Native, Expo,
+                MySQL, SQL Server, SQLite y Firebase. Para backend con Java uso Spring Boot.
+              </p>
+            </details>
+            <details>
+              <summary>¿Cómo manejas los usuarios y permisos?</summary>
+              <p>
+                Cada proyecto define sus roles (por ejemplo administrador, empleado y cliente). El
+                acceso se valida en el servidor y las contraseñas se guardan con hash o se delegan a
+                Firebase Auth.
+              </p>
+            </details>
+            <details>
+              <summary>¿Cuánto demora un proyecto?</summary>
+              <p>
+                Un catálogo o una landing page toma entre 5 y 7 días hábiles. Una aplicación web o
+                móvil depende de los módulos y roles; la fecha de entrega queda en la cotización.
+              </p>
+            </details>
+            <details>
+              <summary>¿Cómo cobras?</summary>
+              <p>
+                50% de anticipo para empezar y 50% al entregar. El alcance, el precio y las rondas de
+                cambios quedan por escrito en una cotización de una página.
+              </p>
+            </details>
+            <details>
+              <summary>¿Cobras comisión por los pedidos de los catálogos?</summary>
               <p>
                 No. El catálogo se cobra una vez y los pedidos llegan directo a tu WhatsApp. WhatsApp
                 no cobra por recibir mensajes.
               </p>
             </details>
             <details>
-              <summary>¿Mis clientes tienen que crear una cuenta?</summary>
-              <p>
-                No. Abren un enlace en el navegador, eligen sus productos y al final se abre WhatsApp
-                con el mensaje listo para enviar.
-              </p>
-            </details>
-            <details>
-              <summary>¿Puedo actualizar los precios yo mismo?</summary>
-              <p>
-                Sí. Los productos, precios y fotos están en un archivo aparte. Te explico cómo
-                cambiarlo o lo hago yo si contratas el mantenimiento mensual.
-              </p>
-            </details>
-            <details>
-              <summary>¿Cuánto demora?</summary>
-              <p>
-                Entre 5 y 7 días hábiles desde que recibo el anticipo y el contenido completo: fotos,
-                precios, textos y número de WhatsApp.
-              </p>
-            </details>
-            <details>
-              <summary>¿Puedo usar mi propio dominio?</summary>
-              <p>
-                Sí. El paquete Completo incluye configurarlo. El dominio se compra a nombre del
-                negocio y cuesta aproximadamente US$10 a US$15 al año.
-              </p>
-            </details>
-            <details>
               <summary>¿Trabajas con negocios de otras ciudades?</summary>
               <p>
-                Sí. La reunión y la entrega se pueden hacer por WhatsApp o videollamada. Presencial
-                en Copacabana, Bello, Girardota y el norte de Medellín.
+                Sí. La reunión, el desarrollo y la entrega se pueden hacer por WhatsApp o
+                videollamada. Presencial en Copacabana, Bello, Girardota y el norte de Medellín.
               </p>
             </details>
             <details>
               <summary>¿Qué necesitas para empezar?</summary>
               <p>
-                Tu carta con precios, fotos de los productos, logo si lo tienes y el número de
-                WhatsApp que recibe los pedidos. Si falta algún precio, queda como “por confirmar”.
+                Para un catálogo: carta, fotos y número de WhatsApp. Para una aplicación: una
+                descripción del proceso, los roles que van a usarla y los datos que necesitas
+                guardar. Si ya tienes algo en Excel o papel, sirve como punto de partida.
               </p>
             </details>
           </div>
@@ -388,20 +575,23 @@
       <section class="contact-band" id="contacto">
         <div class="shell contact-inner">
           <div>
-            <h2>¿Armamos tu catálogo?</h2>
+            <h2>¿Tienes una idea o un proceso por digitalizar?</h2>
             <p>
-              Escríbeme y te digo si tu carta encaja con lo que hago. Respondo yo, Simón.
+              Cuéntame qué necesitas y te digo con franqueza si lo puedo hacer, cuánto costaría y en
+              cuánto tiempo. Respondo yo, Simón.
             </p>
           </div>
           <div class="contact-actions">
             <a
               class="button button-accent"
-              href="https://wa.me/573150004510?text=Hola%20Sim%C3%B3n%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n%20sobre%20un%20cat%C3%A1logo%20digital%20para%20mi%20negocio."
+              href="https://wa.me/573150004510?text=Hola%20Sim%C3%B3n%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20contarte%20sobre%20un%20proyecto."
               target="_blank"
               rel="noopener"
               >Escribir por WhatsApp</a
             >
-            <a class="contact-mail" href="mailto:morales.ssimon2007@gmail.com?subject=Cat%C3%A1logo%20digital%20para%20mi%20negocio"
+            <a
+              class="contact-mail"
+              href="mailto:morales.ssimon2007@gmail.com?subject=Proyecto%20web%20o%20m%C3%B3vil"
               >morales.ssimon2007@gmail.com</a
             >
           </div>
